@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "DiscordSuite": {
+      "type": "http",
+      "url": "https://mcp.discordsuite.io/mcp"
+    }
+  }
+}

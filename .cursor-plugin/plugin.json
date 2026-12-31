@@ -1,0 +1,22 @@
+{
+  "name": "discordsuite",
+  "displayName": "DiscordSuite",
+  "version": "1.0.0",
+  "description": "Manage your Discord messages just by asking: catch up on busy channels, find what was decided, export chats to files and delete the messages you no longer want.",
+  "author": {
+    "name": "Blackfyre Holdings LLC",
+    "email": "support@discordsuite.io"
+  },
+  "homepage": "https://discordsuite.io/connect-to-ai/",
+  "repository": "https://github.com/DiscordSuite/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "messages",
+    "export",
+    "delete",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
